@@ -1,0 +1,28 @@
+{
+  "name": "order-api",
+  "version": "1.0.0",
+  "description": "API de pedidos - teste técnico",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [
+    "api",
+    "orders",
+    "node",
+    "express",
+    "mongodb"
+  ],
+  "author": "Carlos Parra",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}
